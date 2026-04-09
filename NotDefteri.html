@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List Uygulaması</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .todo {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 300px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+    input {
+      width: 70%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      padding: 8px 12px;
+      margin-left: 5px;
+      border: none;
+      border-radius: 5px;
+      background: #0078d7;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #005fa3;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 15px;
+    }
+    li {
+      background: #eee;
+      margin: 5px 0;
+      padding: 8px;
+      border-radius: 5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .delete {
+      background: #dc3545;
+      padding: 5px 8px;
+      border-radius: 5px;
+      cursor: pointer;
+      color: white;
+    }
+    .delete:hover {
+      background: #a71d2a;
+    }
+  </style>
+</head>
+<body>
+  <div class="todo">
+    <h2>Görev Listesi</h2>
+    <input type="text" id="taskInput" placeholder="Yeni görev...">
+    <button onclick="addTask()">Ekle</button>
+    <ul id="taskList"></ul>
+  </div>
+
+  <script>
+    function addTask() {
+      const input = document.getElementById("taskInput");
+      const task = input.value.trim();
+      if (task !== "") {
+        const li = document.createElement("li");
+        li.innerHTML = `${task} <span class="delete" onclick="removeTask(this)">Sil</span>`;
+        document.getElementById("taskList").appendChild(li);
+        input.value = "";
+      }
+    }
+
+    function removeTask(element) {
+      element.parentElement.remove();
+    }
+  </script>
+</body>
+</html>

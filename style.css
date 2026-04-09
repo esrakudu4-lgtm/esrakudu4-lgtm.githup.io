@@ -1,0 +1,97 @@
+/* Genel ayarlar */
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  margin: 0;
+  padding: 0;
+  color: #4179c4;
+}
+
+/* Header */
+header {
+  background: #005fa3; /* koyu mavi */
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+}
+
+.tema-btn {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #fff;
+}
+
+/* Navigasyon */
+nav {
+  background: #0078d7; /* açık mavi */
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffcc00; /* hover için sarı */
+}
+
+/* Kartlar */
+.card {
+  background: #fff;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 900px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Profil fotoğrafı */
+.profil {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+/* Skill barlar */
+.skills .skill {
+  margin: 10px 0;
+}
+
+.skills span {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.bar {
+  height: 20px;
+  border-radius: 5px;
+}
+
+.html { background: #e34c26; width: 20%; }
+.css { background: #264de4; width: 20%; }
+.js { background: #f7df1e; width: 25%; }
+.photoshop { background: #31a8ff; width: 80%; }
+.illustrator { background: #ff9a00; width: 70%; }
+.indesign { background: #ff3366; width: 65%; }
+
+/* Proje ve tasarım grid */
+.proje-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content
